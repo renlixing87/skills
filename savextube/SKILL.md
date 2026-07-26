@@ -378,4 +378,3 @@ sxt set wcbot reply on                # 下载完成后回传微信
 | `设置不存在` | `sxt set list` 查可用 key |
 | `历史 ID 必须是整数` | `sxt his list` 取数字 ID |
 | 删除/清空提示确认 | 加 `--yes` 跳过 |
-
